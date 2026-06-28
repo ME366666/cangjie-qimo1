@@ -8,6 +8,14 @@
       "exeName": "",
       "hasSubPkgs": false
     },
+    "kb.cli": {
+      "rootPackageName": "kb",
+      "fileNameHash": "-4542281553960207163",
+      "timeStamp": 1782629063,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
     "kb": {
       "rootPackageName": "kb",
       "fileNameHash": "8964802010614779121",
@@ -16,18 +24,10 @@
       "exeName": "main",
       "hasSubPkgs": true
     },
-    "kb.editor": {
+    "kb.fetcher": {
       "rootPackageName": "kb",
-      "fileNameHash": "6957445220956825935",
-      "timeStamp": 1782579675,
-      "isBuilt": true,
-      "exeName": "",
-      "hasSubPkgs": false
-    },
-    "kb.query": {
-      "rootPackageName": "kb",
-      "fileNameHash": "9183565012682397159",
-      "timeStamp": 1782579675,
+      "fileNameHash": "1877935491757072813",
+      "timeStamp": 1782583219,
       "isBuilt": true,
       "exeName": "",
       "hasSubPkgs": false
@@ -48,30 +48,6 @@
       "exeName": "",
       "hasSubPkgs": false
     },
-    "kb.domain": {
-      "rootPackageName": "kb",
-      "fileNameHash": "8210169684342009273",
-      "timeStamp": 1782579675,
-      "isBuilt": true,
-      "exeName": "",
-      "hasSubPkgs": false
-    },
-    "kb.cli": {
-      "rootPackageName": "kb",
-      "fileNameHash": "-4542281553960207163",
-      "timeStamp": 1782629063,
-      "isBuilt": true,
-      "exeName": "",
-      "hasSubPkgs": false
-    },
-    "kb.fetcher": {
-      "rootPackageName": "kb",
-      "fileNameHash": "1877935491757072813",
-      "timeStamp": 1782583219,
-      "isBuilt": true,
-      "exeName": "",
-      "hasSubPkgs": false
-    },
     "kb.config": {
       "rootPackageName": "kb",
       "fileNameHash": "6087201490550291869",
@@ -84,6 +60,30 @@
       "rootPackageName": "kb",
       "fileNameHash": "-141455244650767933",
       "timeStamp": 1782629386,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb.query": {
+      "rootPackageName": "kb",
+      "fileNameHash": "9183565012682397159",
+      "timeStamp": 1782579675,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb.editor": {
+      "rootPackageName": "kb",
+      "fileNameHash": "6957445220956825935",
+      "timeStamp": 1782579675,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb.domain": {
+      "rootPackageName": "kb",
+      "fileNameHash": "8210169684342009273",
+      "timeStamp": 1782579675,
       "isBuilt": true,
       "exeName": "",
       "hasSubPkgs": false

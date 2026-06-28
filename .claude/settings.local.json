@@ -50,7 +50,16 @@
       "Bash(kb today:*)",
       "Bash(./kb.exe help:*)",
       "Bash(find \"D:\\\\develop\\\\project\\\\cangjie-qimo1\\\\class\\\\src\" -name \"*.cj\" -exec wc -l {} \\\\;)",
-      "Bash(xargs wc:*)"
+      "Bash(xargs wc:*)",
+      "Bash(ldd \"C:/Users/17318/bin/kb.exe\")",
+      "Bash(objdump -p \"C:/Users/17318/bin/kb.exe\")",
+      "Read(//c/Cangjie/**)",
+      "Bash(cjpm --version)",
+      "Read(//d/Cangjie110/Cangjie/runtime/**)",
+      "Read(//d/Cangjie110/Cangjie/bin/**)",
+      "Read(//d/Cangjie110/Cangjie/**)",
+      "Bash(cp \"D:/Cangjie110/Cangjie/runtime/lib/windows_x86_64_cjnative/\"*.dll \"D:/develop/project/cangjie-qimo1/class/\")",
+      "Bash(ls \"D:/develop/project/cangjie-qimo1/class/\"*.dll)"
     ]
   }
 }
