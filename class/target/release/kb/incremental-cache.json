@@ -1,0 +1,94 @@
+{
+  "packageInformation": {
+    "kb.store": {
+      "rootPackageName": "kb",
+      "fileNameHash": "-9060182870475246005",
+      "timeStamp": 1782579675,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb": {
+      "rootPackageName": "kb",
+      "fileNameHash": "8964802010614779121",
+      "timeStamp": 1782583814,
+      "isBuilt": true,
+      "exeName": "main",
+      "hasSubPkgs": true
+    },
+    "kb.editor": {
+      "rootPackageName": "kb",
+      "fileNameHash": "6957445220956825935",
+      "timeStamp": 1782579675,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb.query": {
+      "rootPackageName": "kb",
+      "fileNameHash": "9183565012682397159",
+      "timeStamp": 1782579675,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb.render": {
+      "rootPackageName": "kb",
+      "fileNameHash": "2118756006331928738",
+      "timeStamp": 1782579675,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb.calendar": {
+      "rootPackageName": "kb",
+      "fileNameHash": "3765255902288770233",
+      "timeStamp": 1782581926,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb.domain": {
+      "rootPackageName": "kb",
+      "fileNameHash": "8210169684342009273",
+      "timeStamp": 1782579675,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb.cli": {
+      "rootPackageName": "kb",
+      "fileNameHash": "-4542281553960207163",
+      "timeStamp": 1782629063,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb.fetcher": {
+      "rootPackageName": "kb",
+      "fileNameHash": "1877935491757072813",
+      "timeStamp": 1782583219,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb.config": {
+      "rootPackageName": "kb",
+      "fileNameHash": "6087201490550291869",
+      "timeStamp": 1782583786,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "kb.capture": {
+      "rootPackageName": "kb",
+      "fileNameHash": "-141455244650767933",
+      "timeStamp": 1782629386,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    }
+  },
+  "jsonHash": "6826271610506752217",
+  "rootPackageName": "kb"
+}

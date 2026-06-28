@@ -1,0 +1,1985 @@
+{
+  "bin": {},
+  "pkg-build": {
+    "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\config": {
+      "package": "kb.config",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782581804,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\config\\config.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.fs",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\config\\config.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.binary": [
+            "std.core"
+          ]
+        },
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.fs": [
+            "std.collection",
+            "std.core",
+            "std.io",
+            "std.time"
+          ]
+        },
+        {
+          "std.io": [
+            "std.core"
+          ]
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        },
+        {
+          "std.time": [
+            "std.binary",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.io"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\editor": {
+      "package": "kb.editor",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782579675,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\editor\\editor.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.store",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\editor\\editor.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\editor\\editor.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\render": {
+      "package": "kb.render",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782579675,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\render\\render.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.query",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\render\\render.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\render\\render.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\fetcher": {
+      "package": "kb.fetcher",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782581738,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.config",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\fetcher\\fetcher.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\fetcher\\fetcher.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\fetcher\\fetcher.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.convert",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\fetcher\\fetcher.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.fs",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\fetcher\\fetcher.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.process",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\fetcher\\fetcher.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.binary": [
+            "std.core"
+          ]
+        },
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.fs": [
+            "std.collection",
+            "std.core",
+            "std.io",
+            "std.time"
+          ]
+        },
+        {
+          "std.io": [
+            "std.core"
+          ]
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        },
+        {
+          "std.process": [
+            "std.collection",
+            "std.core",
+            "std.fs",
+            "std.io",
+            "std.sync",
+            "std.time"
+          ]
+        },
+        {
+          "std.sync": [
+            "std.core",
+            "std.time"
+          ]
+        },
+        {
+          "std.time": [
+            "std.binary",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.io"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\query": {
+      "package": "kb.query",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782579675,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.calendar",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\query\\query.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\query\\query.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\query\\query.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.convert",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\query\\query.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli": {
+      "package": "kb.cli",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782579675,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.calendar",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.config",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.editor",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.fetcher",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.query",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.render",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.store",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            },
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.convert",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.env",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.time",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.binary": [
+            "std.core"
+          ]
+        },
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.env": [
+            "std.collection",
+            "std.core",
+            "std.fs",
+            "std.io",
+            "std.sync"
+          ]
+        },
+        {
+          "std.fs": [
+            "std.collection",
+            "std.core",
+            "std.io",
+            "std.time"
+          ]
+        },
+        {
+          "std.io": [
+            "std.core"
+          ]
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        },
+        {
+          "std.sync": [
+            "std.core",
+            "std.time"
+          ]
+        },
+        {
+          "std.time": [
+            "std.binary",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.io"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src": {
+      "package": "kb",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782580282,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.cli",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\main.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.config",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\main.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.core": []
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\store": {
+      "package": "kb.store",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782579675,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\store\\store.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\store\\store.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.convert",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\store\\store.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.fs",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\store\\store.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.binary": [
+            "std.core"
+          ]
+        },
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.fs": [
+            "std.collection",
+            "std.core",
+            "std.io",
+            "std.time"
+          ]
+        },
+        {
+          "std.io": [
+            "std.core"
+          ]
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        },
+        {
+          "std.time": [
+            "std.binary",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.io"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\domain": {
+      "package": "kb.domain",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782579675,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\domain\\types.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.deriving",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\domain\\types.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.sort",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\domain\\types.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.ast": [
+            "std.collection",
+            "std.core"
+          ]
+        },
+        {
+          "std.binary": [
+            "std.core"
+          ]
+        },
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.deriving": [
+            "std.ast",
+            "std.collection",
+            "std.core",
+            "std.deriving.api",
+            "std.deriving.builtins",
+            "std.deriving.impl"
+          ]
+        },
+        {
+          "std.deriving.api": [
+            "std.ast",
+            "std.collection",
+            "std.core",
+            "std.sync",
+            "std.unicode"
+          ]
+        },
+        {
+          "std.deriving.builtins": [
+            "std.ast",
+            "std.collection",
+            "std.core",
+            "std.deriving.api",
+            "std.deriving.resolve"
+          ]
+        },
+        {
+          "std.deriving.impl": [
+            "std.ast",
+            "std.collection",
+            "std.core",
+            "std.deriving.api",
+            "std.deriving.resolve"
+          ]
+        },
+        {
+          "std.deriving.resolve": [
+            "std.ast",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.deriving.api"
+          ]
+        },
+        {
+          "std.io": [
+            "std.core"
+          ]
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        },
+        {
+          "std.sort": [
+            "std.collection",
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.sync": [
+            "std.core",
+            "std.time"
+          ]
+        },
+        {
+          "std.time": [
+            "std.binary",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.io"
+          ]
+        },
+        {
+          "std.unicode": [
+            "std.collection",
+            "std.core"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\calendar": {
+      "package": "kb.calendar",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782581926,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\calendar\\calendar.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.convert",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\bestclass\\class\\src\\calendar\\calendar.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\class\\src\\editor": {
+      "package": "kb.editor",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782579675,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\editor\\editor.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.store",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\editor\\editor.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\editor\\editor.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\class\\src\\calendar": {
+      "package": "kb.calendar",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782581926,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\calendar\\calendar.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.convert",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\calendar\\calendar.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\class\\src\\render": {
+      "package": "kb.render",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782579675,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\render\\render.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.query",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\render\\render.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\render\\render.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\class\\src\\store": {
+      "package": "kb.store",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782579675,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\store\\store.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\store\\store.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.convert",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\store\\store.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.fs",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\store\\store.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.binary": [
+            "std.core"
+          ]
+        },
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.fs": [
+            "std.collection",
+            "std.core",
+            "std.io",
+            "std.time"
+          ]
+        },
+        {
+          "std.io": [
+            "std.core"
+          ]
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        },
+        {
+          "std.time": [
+            "std.binary",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.io"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\class\\src": {
+      "package": "kb",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782583814,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.cli",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\main.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.config",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\main.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\main.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.store",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\main.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\main.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.env",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\main.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.fs",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\main.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.binary": [
+            "std.core"
+          ]
+        },
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.env": [
+            "std.collection",
+            "std.core",
+            "std.fs",
+            "std.io",
+            "std.sync"
+          ]
+        },
+        {
+          "std.fs": [
+            "std.collection",
+            "std.core",
+            "std.io",
+            "std.time"
+          ]
+        },
+        {
+          "std.io": [
+            "std.core"
+          ]
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        },
+        {
+          "std.sync": [
+            "std.core",
+            "std.time"
+          ]
+        },
+        {
+          "std.time": [
+            "std.binary",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.io"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\class\\src\\config": {
+      "package": "kb.config",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782583786,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\config\\config.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.fs",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\config\\config.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.binary": [
+            "std.core"
+          ]
+        },
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.fs": [
+            "std.collection",
+            "std.core",
+            "std.io",
+            "std.time"
+          ]
+        },
+        {
+          "std.io": [
+            "std.core"
+          ]
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        },
+        {
+          "std.time": [
+            "std.binary",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.io"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\class\\src\\capture": {
+      "package": "kb.capture",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782629386,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\capture\\extractor.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\capture\\extractor.cj"
+            },
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\capture\\json.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.convert",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\capture\\extractor.cj"
+            },
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\capture\\json.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\class\\src\\fetcher": {
+      "package": "kb.fetcher",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782583219,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.config",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\fetcher\\fetcher.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\fetcher\\fetcher.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\fetcher\\fetcher.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\class\\src\\query": {
+      "package": "kb.query",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782579675,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.calendar",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\query\\query.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\query\\query.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\query\\query.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.convert",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\query\\query.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\class\\src\\domain": {
+      "package": "kb.domain",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782579675,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\domain\\types.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.deriving",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\domain\\types.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.sort",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\domain\\types.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.ast": [
+            "std.collection",
+            "std.core"
+          ]
+        },
+        {
+          "std.binary": [
+            "std.core"
+          ]
+        },
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.deriving": [
+            "std.ast",
+            "std.collection",
+            "std.core",
+            "std.deriving.api",
+            "std.deriving.builtins",
+            "std.deriving.impl"
+          ]
+        },
+        {
+          "std.deriving.api": [
+            "std.ast",
+            "std.collection",
+            "std.core",
+            "std.sync",
+            "std.unicode"
+          ]
+        },
+        {
+          "std.deriving.builtins": [
+            "std.ast",
+            "std.collection",
+            "std.core",
+            "std.deriving.api",
+            "std.deriving.resolve"
+          ]
+        },
+        {
+          "std.deriving.impl": [
+            "std.ast",
+            "std.collection",
+            "std.core",
+            "std.deriving.api",
+            "std.deriving.resolve"
+          ]
+        },
+        {
+          "std.deriving.resolve": [
+            "std.ast",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.deriving.api"
+          ]
+        },
+        {
+          "std.io": [
+            "std.core"
+          ]
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        },
+        {
+          "std.sort": [
+            "std.collection",
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.sync": [
+            "std.core",
+            "std.time"
+          ]
+        },
+        {
+          "std.time": [
+            "std.binary",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.io"
+          ]
+        },
+        {
+          "std.unicode": [
+            "std.collection",
+            "std.core"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    },
+    "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli": {
+      "package": "kb.cli",
+      "isMacro": false,
+      "accessLevel": "public",
+      "timeStamp": 1782629063,
+      "dependencies": [
+        {
+          "orPackage": "",
+          "package": "kb.calendar",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.capture",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.config",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.domain",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.editor",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.fetcher",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.query",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.render",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "kb.store",
+          "isStd": false,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            },
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.collection",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.convert",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.env",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        },
+        {
+          "orPackage": "",
+          "package": "std.time",
+          "isStd": true,
+          "imports": [
+            {
+              "file": "D:\\develop\\project\\cangjie-qimo1\\class\\src\\cli\\cli.cj"
+            }
+          ]
+        }
+      ],
+      "std-dependencies": [
+        {
+          "std.binary": [
+            "std.core"
+          ]
+        },
+        {
+          "std.collection": [
+            "std.core",
+            "std.math"
+          ]
+        },
+        {
+          "std.convert": [
+            "std.core"
+          ]
+        },
+        {
+          "std.core": []
+        },
+        {
+          "std.env": [
+            "std.collection",
+            "std.core",
+            "std.fs",
+            "std.io",
+            "std.sync"
+          ]
+        },
+        {
+          "std.fs": [
+            "std.collection",
+            "std.core",
+            "std.io",
+            "std.time"
+          ]
+        },
+        {
+          "std.io": [
+            "std.core"
+          ]
+        },
+        {
+          "std.math": [
+            "std.core"
+          ]
+        },
+        {
+          "std.sync": [
+            "std.core",
+            "std.time"
+          ]
+        },
+        {
+          "std.time": [
+            "std.binary",
+            "std.collection",
+            "std.convert",
+            "std.core",
+            "std.io"
+          ]
+        }
+      ],
+      "features": [],
+      "product": true,
+      "testUsed": false,
+      "mockUsed": false
+    }
+  },
+  "pkg-test": {}
+}
